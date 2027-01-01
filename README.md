@@ -18,7 +18,9 @@ python3 -m http.server 8000
 
 Any static file server works. The app is native HTML/CSS/ES-module
 JavaScript (`<script type="module" src="./src/app.js"></script>`); there is
-no `package.json`, no CDN, no external font or image.
+no `package.json`, no CDN, no external font or image. The favicon is an
+original inline SVG data URI in `03_reference/index.html`, so browsers do
+not request `/favicon.ico`.
 
 ## Try the four state machines
 
@@ -61,6 +63,20 @@ docker build -t indie-gamedev-forum-8740 .
 docker run --rm --network=none indie-gamedev-forum-8740
 ```
 
+## Host-audit browser evidence
+
+Real headless-Chromium captures of this reference app are kept with the
+verification material:
+
+- `verification/screenshots/desktop_1440x900.png` — 1440×900 desktop layout
+- `verification/screenshots/mobile_390x844.png` — 390×844 mobile layout
+  with bottom navigation
+- `verification/selftest_chromium_report.json` — Chromium `?selftest=1`
+  report (23/23 passed)
+- `verification/blind_trial_summary.json` — isolated clean-room blind-trial
+  summary: a solver given only `01_brief/` and `02_inputs/` reached 20/20,
+  matching the derived reputations exactly
+
 ## Repository layout
 
 | Path | Contents |
@@ -69,7 +85,7 @@ docker run --rm --network=none indie-gamedev-forum-8740
 | `02_inputs/` | Desktop 1440×900 and mobile 390×844 reference mockups (SVG + PNG, original synthetic art), `design_tokens.json` (WCAG ≥ 4.5:1 pairs), `seed.json` (4 boards, 10 users, 24 threads, 72 replies, 3 polls, devlogs), `state_transitions.md/.json` |
 | `03_reference/` | Zero-dependency reference app: `index.html`, `styles.css`, `data/seed.json`, 14 coupled ES modules in `src/` |
 | `04_rubric/` | Binary pass/fail `rubric.yaml` (mirrored at repo root) |
-| `verification/` | Node + Python verifiers, manual checklist, negative-control snapshots |
+| `verification/` | Node + Python verifiers, manual checklist, negative-control snapshots, real Chromium screenshots (`screenshots/desktop_1440x900.png`, `screenshots/mobile_390x844.png`), `selftest_chromium_report.json`, `blind_trial_summary.json` |
 | `mapping.md` | Requirement → implementation → rubric check mapping |
 | `uniqueness.md` | Five-point differentiation from other forum tasks |
 | `provenance.md` | Itemised provenance and licence grant |

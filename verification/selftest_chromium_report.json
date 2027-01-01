@@ -1,0 +1,146 @@
+{
+  "ok": true,
+  "total": 23,
+  "passed": 23,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "seed-valid",
+      "name": "seed validates",
+      "pass": true,
+      "detail": "no errors"
+    },
+    {
+      "id": "seed-counts",
+      "name": "seed counts are 4 boards / 10 users / 24 threads / 72 replies / 3 polls",
+      "pass": true,
+      "detail": "{\"boards\":4,\"users\":10,\"threads\":24,\"replies\":72,\"polls\":3,\"devlogs\":12,\"notifications\":8,\"threadsByBoard\":{\"showcase\":6,\"devlog\":6,\"qa\":7,\"team\":5},\"acceptedQuestions\":4,\"totalBallots\":24}"
+    },
+    {
+      "id": "acceptance-valid",
+      "name": "at most one accepted answer per question",
+      "pass": true,
+      "detail": "all questions valid"
+    },
+    {
+      "id": "polls-valid",
+      "name": "every poll: sum(votes)==voters and sum(pct)==100",
+      "pass": true,
+      "detail": "[\"p1\",\"p2\",\"p3\"]"
+    },
+    {
+      "id": "largest-remainder-thirds",
+      "name": "largest remainder: [1,1,1] sums to 100",
+      "pass": true,
+      "detail": "34+33+33"
+    },
+    {
+      "id": "largest-remainder-empty",
+      "name": "empty poll percentages are all zero",
+      "pass": true,
+      "detail": "0,0,0"
+    },
+    {
+      "id": "poll-p1-sums",
+      "name": "poll p1 votes and percentages reconcile",
+      "pass": true,
+      "detail": "9 votes, 9 voters, pct 45+33+11+11"
+    },
+    {
+      "id": "poll-p2-sums",
+      "name": "poll p2 votes and percentages reconcile",
+      "pass": true,
+      "detail": "7 votes, 7 voters, pct 29+57+14"
+    },
+    {
+      "id": "poll-p3-sums",
+      "name": "poll p3 votes and percentages reconcile",
+      "pass": true,
+      "detail": "8 votes, 8 voters, pct 25+38+12+25"
+    },
+    {
+      "id": "accept-transfer",
+      "name": "OP can move the accepted badge atomically",
+      "pass": true,
+      "detail": "accepted=r038"
+    },
+    {
+      "id": "accept-reputation",
+      "name": "acceptance moves reputation by the formula amount (+15)",
+      "pass": true,
+      "detail": "122 -> 137"
+    },
+    {
+      "id": "accept-notification",
+      "name": "acceptance notifies the answer author",
+      "pass": true,
+      "detail": "unread=1"
+    },
+    {
+      "id": "non-op-rejected",
+      "name": "non-OP acceptance is rejected with no state change",
+      "pass": true,
+      "detail": "reason=not_op"
+    },
+    {
+      "id": "open-to-answered",
+      "name": "first visible reply moves open -> answered",
+      "pass": true,
+      "detail": "open -> answered"
+    },
+    {
+      "id": "revote-integrity",
+      "name": "re-vote: old -1, new +1, total unchanged, pct sums to 100",
+      "pass": true,
+      "detail": "total 9 -> 9, pct 33+45+11+11"
+    },
+    {
+      "id": "badge-sync-before",
+      "name": "header/bottom-nav/drawer badges agree before mark-read",
+      "pass": true,
+      "detail": "{\"header\":3,\"bottomNav\":3,\"drawer\":3,\"unreadItems\":3}"
+    },
+    {
+      "id": "badge-sync-after",
+      "name": "mark-all-read zeroes every badge surface",
+      "pass": true,
+      "detail": "{\"header\":0,\"bottomNav\":0,\"drawer\":0,\"unreadItems\":0}"
+    },
+    {
+      "id": "hide-undo-accepted",
+      "name": "hiding accepted reply clears acceptance; undo restores it exactly",
+      "pass": true,
+      "detail": "hidden status=answered, restored=r038"
+    },
+    {
+      "id": "devlog-filter",
+      "name": "milestone filter returns only that milestone",
+      "pass": true,
+      "detail": "beta=3/12"
+    },
+    {
+      "id": "devlog-valid",
+      "name": "devlog versions are semantic and ordered per project",
+      "pass": true,
+      "detail": "ordered"
+    },
+    {
+      "id": "reputation-consistent",
+      "name": "leaderboard reputation equals user-card reputation",
+      "pass": true,
+      "detail": "pixelforge:228 ada_systems:214 theo_dev:137 rin_atelier:137 inesbuilds:133 samloops:121 petra_playtests:110 milo_audio:105 junmakes:103 leomakesgames:101"
+    },
+    {
+      "id": "view-switch-preserves",
+      "name": "view switches preserve votes, acceptance, and filters",
+      "pass": true,
+      "detail": "ballot=p1b, accepted=r038, milestone=beta"
+    },
+    {
+      "id": "contrast",
+      "name": "design-token text pairs meet WCAG >= 4.5:1",
+      "pass": true,
+      "detail": "16.30, 10.20, 9.22, 10.99, 10.12"
+    }
+  ]
+}

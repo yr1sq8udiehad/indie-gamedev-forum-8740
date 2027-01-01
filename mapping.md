@@ -33,14 +33,15 @@ binary rubric check in `rubric.yaml` (mirrored in `04_rubric/rubric.yaml`).
 | Report/hide with exact undo | `src/moderationService.js` snapshot stack | `func-report-undo` |
 | Reputation formula consistent card vs leaderboard | `reputationBreakdown` shared derivation | `quant-reputation` |
 | State preserved across view switches | store-owned state, hash router in `src/router.js` | `quant-node-verifier` |
-| Built-in `?selftest=1` JSON report | `src/selftestRunner.js`, `window.__SELFTEST_REPORT__` | `func-selftest` |
+| Built-in `?selftest=1` JSON report | `src/selftestRunner.js`, `window.__SELFTEST_REPORT__`; Chromium run archived at `verification/selftest_chromium_report.json` (23/23) | `func-selftest` |
+| No `/favicon.ico` request (zero 404s) | Original inline SVG data-URI `<link rel="icon">` in `03_reference/index.html`, zero external URLs | `visual-cover-art` |
 
 ## Visual requirements (criterion 3, visual part)
 
 | Requirement | Implementation | Rubric check |
 |---|---|---|
-| Desktop 3-column layout at 1440×900 | `.layout` grid `248px minmax(0,1fr) 320px` in `styles.css` | `visual-desktop-layout` |
-| Mobile ≤640px single column + bottom navigation, no overlap | `@media (max-width: 640px)`, fixed `.bottom-nav`, body bottom padding | `visual-mobile-layout` |
+| Desktop 3-column layout at 1440×900 | `.layout` grid `248px minmax(0,1fr) 320px` in `styles.css`; real Chromium capture `verification/screenshots/desktop_1440x900.png` | `visual-desktop-layout` |
+| Mobile ≤640px single column + bottom navigation, no overlap | `@media (max-width: 640px)`, fixed `.bottom-nav`, body bottom padding; real Chromium capture `verification/screenshots/mobile_390x844.png` | `visual-mobile-layout` |
 | Hierarchy, accepted badges, poll bars recognisable | `.pill-accepted`, `.reply-card.is-accepted`, `.poll-bar` | `visual-badges-bars` |
 | Contrast ≥ 4.5:1, token tolerances | `design_tokens.json` pairs, CSS variables mirror tokens | `visual-contrast` |
 | Original inline SVG cover art + gradients | `src/svgArt.js` motif generators | `visual-cover-art` |
@@ -56,6 +57,7 @@ binary rubric check in `rubric.yaml` (mirrored in `04_rubric/rubric.yaml`).
 | `reputation == formula` everywhere | `reputationBreakdown` derivation | `quant-reputation` |
 | Negative controls detected; baseline rejected | `verification/negative_controls/` | `quant-negative-controls`, `quant-baseline-rejected` |
 | Code substance: ≥11 modules, ≥1400 net LOC, ≥16 import edges | `03_reference/src/` (14 modules) | `quant-node-verifier` |
+| Brief/inputs independently solvable (clean-room) | `verification/blind_trial_summary.json`: solver given only `01_brief/` + `02_inputs/` reached 20/20 with exact derived reputations, 0 console errors / JS exceptions | `quant-node-verifier`, `func-selftest` |
 
 ## Provenance, licence, uniqueness (criteria 4–5)
 
