@@ -1,0 +1,150 @@
+{
+  "name": "indie-gamedev-forum tokens",
+  "version": 1,
+  "colors": {
+    "bg": "#0f1420",
+    "surface": "#182032",
+    "surfaceRaised": "#202b44",
+    "text": "#f5f1e6",
+    "muted": "#c6cddd",
+    "accent": "#ffb454",
+    "accentInk": "#221503",
+    "teal": "#5eead4",
+    "coral": "#ffa08f",
+    "success": "#8fe3ae",
+    "link": "#9fd0ff",
+    "violet": "#c4b5fd",
+    "border": "#3a4763"
+  },
+  "contrastPairs": [
+    {
+      "foreground": "text",
+      "background": "bg",
+      "ratio": 16.3,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 14.41,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "text",
+      "background": "surfaceRaised",
+      "ratio": 12.48,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "muted",
+      "background": "bg",
+      "ratio": 11.55,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "muted",
+      "background": "surface",
+      "ratio": 10.2,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "accent",
+      "background": "bg",
+      "ratio": 10.43,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "accent",
+      "background": "surface",
+      "ratio": 9.22,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "teal",
+      "background": "surface",
+      "ratio": 10.99,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "coral",
+      "background": "surface",
+      "ratio": 8.27,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "success",
+      "background": "surface",
+      "ratio": 10.66,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "link",
+      "background": "surface",
+      "ratio": 10.02,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "violet",
+      "background": "surface",
+      "ratio": 8.81,
+      "minimum": 4.5
+    },
+    {
+      "foreground": "accentInk",
+      "background": "accent",
+      "ratio": 10.12,
+      "minimum": 4.5
+    }
+  ],
+  "typography": {
+    "fontStack": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+    "monoStack": "ui-monospace, 'SF Mono', Menlo, Consolas, monospace",
+    "sizesPx": {
+      "caption": 12,
+      "body": 15,
+      "lead": 17,
+      "title": 22,
+      "display": 30
+    },
+    "lineHeights": {
+      "body": 1.55,
+      "title": 1.2
+    },
+    "weights": {
+      "regular": 400,
+      "medium": 600,
+      "bold": 800
+    }
+  },
+  "spacingPx": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "xxl": 32
+  },
+  "radiiPx": {
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "pill": 999
+  },
+  "layout": {
+    "desktopColumns": "248px minmax(0,1fr) 320px",
+    "maxWidthPx": 1440,
+    "mobileBreakpointPx": 640,
+    "tabletBreakpointPx": 1024,
+    "mobileBottomNavHeightPx": 64,
+    "headerHeightPx": 60
+  },
+  "breakpoints": {
+    "mobile": "<=640px single column + bottom navigation",
+    "tablet": "641-1024px two columns",
+    "desktop": ">1024px three columns (reference 1440x900)"
+  },
+  "motion": {
+    "transitionMs": 160,
+    "note": "State/count correctness takes priority over animation; transitions are decorative only."
+  }
+}

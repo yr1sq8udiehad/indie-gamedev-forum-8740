@@ -1,0 +1,19 @@
+HARBOR COMPLIANCE SCAN REPORT
+=============================
+Target: /home/hatch/work/indie-gamedev-forum-8740
+Status: PASS
+Components Scanned: 1
+Blocked License Violations: 0
+Weak Copyleft Warnings: 0
+Unknown / Unresolved Licenses: 0
+Secret / PII Findings: 0
+Suppressed Synthetic PII Matches: 0
+
+[License Violations]
+  None
+
+[Secret & PII Findings]
+  None
+
+[Ecosystem Summary]
+  repository: 1

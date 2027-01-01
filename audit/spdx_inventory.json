@@ -1,0 +1,42 @@
+{
+  "components": [
+    {
+      "category": "permissive",
+      "ecosystem": "repository",
+      "name": "LICENSE",
+      "raw_license": "MIT",
+      "source_file": "LICENSE",
+      "spdx": "MIT",
+      "version": "root"
+    }
+  ],
+  "license_violations": [],
+  "policy": {
+    "blocked_licenses": [
+      "GPL",
+      "AGPL",
+      "SSPL",
+      "unknown_copyleft",
+      "proprietary"
+    ],
+    "fail_on_weak_copyleft": true,
+    "strict_unknown": false
+  },
+  "schema_version": "1.0",
+  "secret_pii_findings": [],
+  "status": "PASS",
+  "summary": {
+    "blocked_license_count": 0,
+    "ecosystems": {
+      "repository": 1
+    },
+    "secret_pii_finding_count": 0,
+    "suppressed_synthetic_pii_count": 0,
+    "total_components": 1,
+    "unknown_license_count": 0,
+    "weak_copyleft_count": 0
+  },
+  "suppressed_synthetic_pii": [],
+  "target": "/home/hatch/work/indie-gamedev-forum-8740",
+  "weak_copyleft_warnings": []
+}

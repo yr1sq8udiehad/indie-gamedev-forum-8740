@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "qaAcceptance": {
+    "states": [
+      "open",
+      "answered",
+      "accepted"
+    ],
+    "derivedFrom": "acceptedReplyId + visible reply count",
+    "transitions": [
+      {
+        "from": "open",
+        "event": "first visible reply added",
+        "to": "answered",
+        "guard": "reply author is any signed-in persona"
+      },
+      {
+        "from": "answered",
+        "event": "accept(reply)",
+        "to": "accepted",
+        "guard": "actor == thread author (OP) and reply belongs to thread and reply is visible"
+      },
+      {
+        "from": "accepted",
+        "event": "accept(otherReply)",
+        "to": "accepted",
+        "guard": "actor == OP; acceptedReplyId is replaced atomically, previous badge removed"
+      },
+      {
+        "from": "accepted",
+        "event": "accepted reply hidden by moderation",
+        "to": "answered",
+        "guard": "acceptedReplyId cleared in the same transition"
+      },
+      {
+        "from": "any",
+        "event": "accept(reply) by non-OP",
+        "to": "unchanged",
+        "guard": "rejected with reason not_op; no state, reputation, or notification change"
+      }
+    ],
+    "invariants": [
+      "at most one accepted reply per thread",
+      "accepted reply belongs to the thread",
+      "reputation is re-derived after every acceptance change"
+    ]
+  },
+  "pollVoting": {
+    "states": [
+      "not_voted",
+      "voted(option)"
+    ],
+    "transitions": [
+      {
+        "from": "not_voted",
+        "event": "vote(option)",
+        "to": "voted(option)",
+        "effect": "ballots[user]=option; option count +1"
+      },
+      {
+        "from": "voted(a)",
+        "event": "vote(b), b != a",
+        "to": "voted(b)",
+        "effect": "option a count -1 and option b count +1 atomically; total unchanged"
+      },
+      {
+        "from": "voted(a)",
+        "event": "vote(a)",
+        "to": "voted(a)",
+        "effect": "idempotent no-op"
+      }
+    ],
+    "invariants": [
+      "sum(option counts) == number of unique voters",
+      "percentages use largest remainder (Hamilton) rounding and sum to exactly 100 when total > 0",
+      "all percentages are 0 when total == 0"
+    ]
+  },
+  "notifications": {
+    "states": [
+      "unread",
+      "read"
+    ],
+    "transitions": [
+      {
+        "from": "(none)",
+        "event": "reply to your thread / your answer accepted / mention",
+        "to": "unread",
+        "effect": "one notification created for the recipient, never for the actor themself"
+      },
+      {
+        "from": "unread",
+        "event": "markRead(id)",
+        "to": "read",
+        "effect": "header badge, mobile bottom-nav badge, and drawer count re-derive from the same list"
+      },
+      {
+        "from": "unread",
+        "event": "markAllRead(user)",
+        "to": "read",
+        "effect": "all of that user's unread notifications become read in one transition"
+      }
+    ],
+    "invariants": [
+      "unread badge == number of unread notifications for the current persona in every view"
+    ]
+  },
+  "moderation": {
+    "states": [
+      "visible",
+      "hidden"
+    ],
+    "transitions": [
+      {
+        "from": "visible",
+        "event": "reportHide(reply|thread)",
+        "to": "hidden",
+        "effect": "item removed from lists and counts; undo snapshot recorded"
+      },
+      {
+        "from": "hidden",
+        "event": "undo()",
+        "to": "visible",
+        "effect": "exact prior visibility, acceptance, and counts restored"
+      }
+    ],
+    "invariants": [
+      "hidden replies do not count toward answered status or reputation",
+      "undo restores the pre-hide state exactly"
+    ]
+  },
+  "reputation": {
+    "formula": "25 + 5*visibleThreads + 2*visibleReplies + 15*acceptedAnswers + totalLikesOnVisibleReplies",
+    "invariants": [
+      "reputation is always derived from current state, never stored",
+      "user cards and leaderboard use the same derivation"
+    ]
+  },
+  "devlogTimeline": {
+    "ordering": "semantic version ascending within a project; newest first across the timeline",
+    "filters": [
+      "all",
+      "prototype",
+      "alpha",
+      "beta",
+      "release"
+    ],
+    "invariants": [
+      "filtering never mutates devlog entries",
+      "view switches preserve poll, acceptance, notification, and filter state"
+    ]
+  }
+}

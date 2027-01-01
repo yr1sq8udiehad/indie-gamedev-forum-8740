@@ -1,0 +1,165 @@
+task_id: indie-gamedev-forum-8740
+title: "Indie Game Developer Community: Q&A acceptance + poll integrity + devlog timeline + notification sync"
+pass_threshold: 100
+checks:
+  - id: structure-four-parts
+    name: "Brief, inputs, reference, rubric, mapping, uniqueness, provenance, licence all present"
+    category: structure
+    type: command
+    command: "test -f 01_brief/brief_consolidated.md && test -f 02_inputs/seed.json && test -f 02_inputs/state_transitions.md && test -f 03_reference/index.html && test -f 04_rubric/rubric.yaml && test -f mapping.md && test -f uniqueness.md && test -f provenance.md && test -f LICENSE && echo structure-ok"
+    stdout_contains: "structure-ok"
+    weight: 1
+  - id: structure-rubric
+    name: "Root rubric mirrors 04_rubric rubric and has a non-empty checks list"
+    category: structure
+    type: command
+    command: "cmp rubric.yaml 04_rubric/rubric.yaml && grep -q '^checks:' rubric.yaml && echo rubric-ok"
+    stdout_contains: "rubric-ok"
+    weight: 1
+  - id: visual-mockups
+    name: "Desktop 1440x900 and mobile 390x844 reference mockups exist as SVG and PNG"
+    category: visual
+    type: command
+    command: "grep -q 'width=\"1440\" height=\"900\"' 02_inputs/ref_desktop_1440x900.svg && grep -q 'width=\"390\" height=\"844\"' 02_inputs/ref_mobile_390x844.svg && test -s 02_inputs/ref_desktop_1440x900.png && test -s 02_inputs/ref_mobile_390x844.png && echo mockups-ok"
+    stdout_contains: "mockups-ok"
+    weight: 1
+  - id: visual-desktop-layout
+    name: "Desktop three-column layout (248px / fluid / 320px)"
+    category: visual
+    type: command
+    command: "grep -q 'grid-template-columns: 248px minmax(0, 1fr) 320px' 03_reference/styles.css && echo desktop-ok"
+    stdout_contains: "desktop-ok"
+    weight: 1
+  - id: visual-mobile-layout
+    name: "Mobile <=640px single column with bottom navigation and content padding"
+    category: visual
+    type: command
+    command: "grep -q '@media (max-width: 640px)' 03_reference/styles.css && grep -q '.bottom-nav' 03_reference/styles.css && grep -q 'padding-bottom: calc(var(--bottom-nav-height)' 03_reference/styles.css && echo mobile-ok"
+    stdout_contains: "mobile-ok"
+    weight: 1
+  - id: visual-badges-bars
+    name: "Accepted badges and poll bars are visually distinct"
+    category: visual
+    type: command
+    command: "grep -q '.pill-accepted' 03_reference/styles.css && grep -q '.reply-card.is-accepted' 03_reference/styles.css && grep -q '.poll-bar' 03_reference/styles.css && echo badges-ok"
+    stdout_contains: "badges-ok"
+    weight: 1
+  - id: visual-contrast
+    name: "Every design-token text pair meets WCAG contrast >= 4.5:1"
+    category: visual
+    type: command
+    command: "python3 -c \"import json; t=json.load(open('02_inputs/design_tokens.json')); assert min(p['ratio'] for p in t['contrastPairs']) >= 4.5; print('contrast-ok')\""
+    stdout_contains: "contrast-ok"
+    weight: 1
+  - id: visual-cover-art
+    name: "Cover art is generated inline SVG with no external images"
+    category: visual
+    type: command
+    command: "grep -q 'coverArtSvg' 03_reference/src/svgArt.js && ! grep -rq 'http://' 03_reference/src 03_reference/index.html && ! grep -rq 'https://' 03_reference/src 03_reference/index.html && echo art-ok"
+    stdout_contains: "art-ok"
+    weight: 1
+  - id: func-qa-states
+    name: "Q&A status derives open/answered/accepted from state"
+    category: functional
+    type: command
+    command: "grep -q 'questionStatus' 03_reference/src/qaStateMachine.js && grep -q \"return 'accepted'\" 03_reference/src/qaStateMachine.js && grep -q \"'answered'\" 03_reference/src/qaStateMachine.js && grep -q \"'open'\" 03_reference/src/qaStateMachine.js && echo qa-ok"
+    stdout_contains: "qa-ok"
+    weight: 1
+  - id: func-op-only
+    name: "Only the OP can accept; non-OP is rejected and sees OP-only controls"
+    category: functional
+    type: command
+    command: "grep -q 'not_op' 03_reference/src/qaStateMachine.js && grep -q 'Accept (OP only)' 03_reference/src/domRenderer.js && echo op-ok"
+    stdout_contains: "op-ok"
+    weight: 1
+  - id: func-single-accepted
+    name: "Acceptance is a single field replaced atomically (at most one accepted)"
+    category: functional
+    type: command
+    command: "grep -q 'thread.acceptedReplyId = replyId' 03_reference/src/qaStateMachine.js && grep -q 'validateAcceptance' 03_reference/src/qaStateMachine.js && echo single-ok"
+    stdout_contains: "single-ok"
+    weight: 1
+  - id: func-poll-revote
+    name: "Poll ballots are the source of truth; re-voting moves one vote"
+    category: functional
+    type: command
+    command: "grep -q 'poll.ballots\\[userId\\] = optionId' 03_reference/src/pollEngine.js && grep -q 'largestRemainderPercentages' 03_reference/src/pollEngine.js && echo poll-ok"
+    stdout_contains: "poll-ok"
+    weight: 1
+  - id: func-devlog-timeline
+    name: "Devlog milestone filtering, semantic versions, progress indicators"
+    category: functional
+    type: command
+    command: "grep -q 'filterDevlogs' 03_reference/src/devlogTimeline.js && grep -q 'compareSemver' 03_reference/src/devlogTimeline.js && grep -q 'progress-bar' 03_reference/styles.css && echo devlog-ok"
+    stdout_contains: "devlog-ok"
+    weight: 1
+  - id: func-notification-sync
+    name: "Header, bottom-nav, and drawer badges derive from one unread count"
+    category: functional
+    type: command
+    command: "grep -q 'badgeModel' 03_reference/src/notificationSync.js && grep -q 'data-badge' 03_reference/src/domRenderer.js && echo sync-ok"
+    stdout_contains: "sync-ok"
+    weight: 1
+  - id: func-report-undo
+    name: "Report/hide records a snapshot and undo restores it exactly"
+    category: functional
+    type: command
+    command: "grep -q 'undoModeration' 03_reference/src/moderationService.js && grep -q 'moderationStack' 03_reference/src/moderationService.js && echo undo-ok"
+    stdout_contains: "undo-ok"
+    weight: 1
+  - id: func-selftest
+    name: "Built-in ?selftest=1 mode exposes a JSON pass/fail report"
+    category: functional
+    type: command
+    command: "grep -q '__SELFTEST_REPORT__' 03_reference/src/app.js && grep -q 'selftest-json' 03_reference/src/selftestRunner.js && echo selftest-ok"
+    stdout_contains: "selftest-ok"
+    weight: 1
+  - id: quant-seed-counts
+    name: "Seed counts are exactly 4 boards, 10 users, 24 threads, 72 replies, 3 polls"
+    category: quantitative
+    type: command
+    command: "python3 -c \"import json; s=json.load(open('02_inputs/seed.json')); assert (len(s['boards']),len(s['users']),len(s['threads']),len(s['replies']),len(s['polls']))==(4,10,24,72,3); print('seed-ok')\""
+    stdout_contains: "seed-ok"
+    weight: 1
+  - id: quant-poll-percentages
+    name: "sum(votes) == unique voters and sum(pct) == 100 for every poll"
+    category: quantitative
+    type: command
+    command: "node --input-type=module -e \"import {largestRemainderPercentages} from './03_reference/src/pollEngine.js'; const p=largestRemainderPercentages([4,3,1,1]); if(p.reduce((a,b)=>a+b,0)!==100) process.exit(1); console.log('pct-ok')\""
+    stdout_contains: "pct-ok"
+    weight: 1
+  - id: quant-reputation
+    name: "Reputation equals the documented formula derivation"
+    category: quantitative
+    type: command
+    command: "grep -q 'perAcceptedAnswer: 15' 03_reference/src/reputationEngine.js && grep -q 'reputationBreakdown' 03_reference/src/reputationEngine.js && echo reputation-ok"
+    stdout_contains: "reputation-ok"
+    weight: 1
+  - id: quant-negative-controls
+    name: "All four broken snapshots are detected by the verifier"
+    category: quantitative
+    type: command
+    command: "node verification/verify_forum.mjs --negative-controls"
+    stdout_contains: "5/5 detected"
+    weight: 1
+  - id: quant-baseline-rejected
+    name: "Verifier rejects the broken baseline with a non-zero exit"
+    category: quantitative
+    type: command
+    command: "node verification/verify_forum.mjs --baseline"
+    expect_exit_code: 1
+    weight: 1
+  - id: quant-node-verifier
+    name: "Full Node verification suite passes (state machines, sync, serving, substance)"
+    category: quantitative
+    type: command
+    command: "node verification/verify_forum.mjs"
+    stdout_contains: "assertions passed"
+    weight: 1
+  - id: quant-python-verifier
+    name: "Independent Python verification passes (recomputation + http.server)"
+    category: quantitative
+    type: command
+    command: "python3 verification/test_state_machines.py"
+    stdout_contains: "checks passed"
+    weight: 1

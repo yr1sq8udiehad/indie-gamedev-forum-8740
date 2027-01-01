@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<rect width="390" height="844" fill="#0f1420"/><rect width="390" height="56" fill="#182032"/>
+<circle cx="28" cy="28" r="12" fill="#ffb454"/><text x="48" y="35" font-family="sans-serif" font-size="16" font-weight="700" fill="#f5f1e6">Indie Gamedev</text>
+<circle cx="352" cy="28" r="11" fill="#202b44"/><circle cx="363" cy="17" r="8" fill="#ffa08f"/><text x="360" y="21" font-family="sans-serif" font-size="10" font-weight="700" fill="#0f1420">3</text>
+<text x="16" y="92" font-family="sans-serif" font-size="13" font-weight="700" fill="#9fd0ff">Q&A HELP</text>
+<text x="16" y="120" font-family="sans-serif" font-size="20" font-weight="800" fill="#f5f1e6">Coyote-time jump fires</text>
+<text x="16" y="146" font-family="sans-serif" font-size="20" font-weight="800" fill="#f5f1e6">twice after landing?</text>
+<rect x="16" y="160" width="104" height="24" rx="12" fill="#8fe3ae"/><text x="30" y="177" font-family="sans-serif" font-size="12" font-weight="700" fill="#0f1420">✓ Accepted</text>
+<text x="130" y="177" font-family="sans-serif" font-size="12" fill="#c6cddd">Jun Park · 3 replies</text>
+<rect x="16" y="204" width="358" height="172" rx="14" fill="#182032" stroke="#8fe3ae" stroke-width="2"/>
+<circle cx="44" cy="238" r="13" fill="#5eead4"/><text x="66" y="244" font-family="sans-serif" font-size="15" font-weight="700" fill="#f5f1e6">Ada Nowak</text>
+<rect x="238" y="220" width="120" height="24" rx="12" fill="#8fe3ae"/><text x="252" y="237" font-family="sans-serif" font-size="12" font-weight="700" fill="#0f1420">✓ Accepted</text>
+<text x="32" y="280" font-family="sans-serif" font-size="14" fill="#c6cddd">Consume both the buffered press</text>
+<text x="32" y="302" font-family="sans-serif" font-size="14" fill="#c6cddd">and the coyote window in the</text>
+<text x="32" y="324" font-family="sans-serif" font-size="14" fill="#c6cddd">same transition.</text>
+<rect x="32" y="332" width="140" height="30" rx="8" fill="#202b44"/><text x="48" y="352" font-family="sans-serif" font-size="13" font-weight="700" fill="#c6cddd">Accepted</text>
+<rect x="16" y="394" width="358" height="172" rx="14" fill="#182032" stroke="#3a4763" stroke-width="1"/>
+<circle cx="44" cy="428" r="13" fill="#c4b5fd"/><text x="66" y="434" font-family="sans-serif" font-size="15" font-weight="700" fill="#f5f1e6">Theo Alvarez</text>
+<text x="32" y="470" font-family="sans-serif" font-size="14" fill="#c6cddd">Check whether your grounded</text>
+<text x="32" y="492" font-family="sans-serif" font-size="14" fill="#c6cddd">flag flickers for one physics</text>
+<text x="32" y="514" font-family="sans-serif" font-size="14" fill="#c6cddd">step on slopes.</text>
+<rect x="32" y="522" width="140" height="30" rx="8" fill="#ffb454"/><text x="48" y="542" font-family="sans-serif" font-size="13" font-weight="700" fill="#221503">Accept answer</text>
+<rect x="16" y="596" width="358" height="150" rx="14" fill="#182032"/>
+<text x="32" y="628" font-family="sans-serif" font-size="14" font-weight="700" fill="#f5f1e6">Spring jam theme poll</text>
+<text x="32" y="658" font-family="sans-serif" font-size="12" fill="#c6cddd">Tide-locked harbours · 45%</text>
+<rect x="32" y="664" width="326" height="9" rx="4" fill="#202b44"/><rect x="32" y="664" width="146" height="9" rx="4" fill="#5eead4"/>
+<text x="32" y="706" font-family="sans-serif" font-size="12" fill="#c6cddd">Garden that fights back · 33%</text>
+<rect x="32" y="712" width="326" height="9" rx="4" fill="#202b44"/><rect x="32" y="712" width="107" height="9" rx="4" fill="#5eead4"/>
+<rect y="780" width="390" height="64" fill="#182032"/>
+<circle cx="52" cy="802" r="9" fill="#ffb454"/>
+<text x="30" y="832" font-family="sans-serif" font-size="12" fill="#f5f1e6">Boards</text>
+<circle cx="144" cy="802" r="9" fill="#202b44"/>
+<text x="122" y="832" font-family="sans-serif" font-size="12" fill="#c6cddd">Devlog</text>
+<circle cx="236" cy="802" r="9" fill="#202b44"/>
+<text x="214" y="832" font-family="sans-serif" font-size="12" fill="#c6cddd">Alerts</text>
+<circle cx="328" cy="802" r="9" fill="#202b44"/>
+<text x="306" y="832" font-family="sans-serif" font-size="12" fill="#c6cddd">Ranks</text>
+<circle cx="238" cy="792" r="9" fill="#ffa08f"/><text x="235" y="796" font-family="sans-serif" font-size="10" font-weight="700" fill="#0f1420">3</text>
+</svg>

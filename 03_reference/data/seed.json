@@ -1,0 +1,1636 @@
+{
+  "meta": {
+    "name": "Indie Game Developer Community",
+    "version": 1,
+    "generated": "original synthetic seed data",
+    "defaultPersonaId": "u02"
+  },
+  "boards": [
+    {
+      "id": "showcase",
+      "name": "Showcase",
+      "icon": "◆",
+      "description": "Playable builds, trailers, and release announcements.",
+      "accent": "#ffb454"
+    },
+    {
+      "id": "devlog",
+      "name": "Devlog",
+      "icon": "◐",
+      "description": "Versioned progress journals with milestone timelines.",
+      "accent": "#5eead4"
+    },
+    {
+      "id": "qa",
+      "name": "Q&A Help",
+      "icon": "?",
+      "description": "Focused questions. The asker accepts exactly one answer.",
+      "accent": "#9fd0ff"
+    },
+    {
+      "id": "team",
+      "name": "Team & Polls",
+      "icon": "◎",
+      "description": "Recruiting, playtest calls, and community decisions.",
+      "accent": "#c4b5fd"
+    }
+  ],
+  "users": [
+    {
+      "id": "u01",
+      "displayName": "Mara Voss",
+      "handle": "pixelforge",
+      "role": "Moderator · systems designer",
+      "bio": "Ships tiny strategy games and keeps the showcase tidy.",
+      "accent": "#ffb454",
+      "joinedAt": "2025-01-10"
+    },
+    {
+      "id": "u02",
+      "displayName": "Jun Park",
+      "handle": "junmakes",
+      "role": "Platformer developer",
+      "bio": "Building a precision platformer about a lighthouse keeper.",
+      "accent": "#5eead4",
+      "joinedAt": "2025-02-11"
+    },
+    {
+      "id": "u03",
+      "displayName": "Theo Alvarez",
+      "handle": "theo_dev",
+      "role": "Gameplay programmer",
+      "bio": "Pathfinding, input buffering, and deterministic replays.",
+      "accent": "#9fd0ff",
+      "joinedAt": "2025-03-12"
+    },
+    {
+      "id": "u04",
+      "displayName": "Ines Duarte",
+      "handle": "inesbuilds",
+      "role": "Tools engineer",
+      "bio": "Level editors and tile pipelines for two-person teams.",
+      "accent": "#c4b5fd",
+      "joinedAt": "2025-04-10"
+    },
+    {
+      "id": "u05",
+      "displayName": "Sam Okafor",
+      "handle": "samloops",
+      "role": "Audio programmer",
+      "bio": "Adaptive music systems and low-latency mixing.",
+      "accent": "#8fe3ae",
+      "joinedAt": "2025-05-11"
+    },
+    {
+      "id": "u06",
+      "displayName": "Rin Takahashi",
+      "handle": "rin_atelier",
+      "role": "Technical artist",
+      "bio": "Shaders, palettes, and readable silhouettes.",
+      "accent": "#ffa08f",
+      "joinedAt": "2025-06-12"
+    },
+    {
+      "id": "u07",
+      "displayName": "Leo Martins",
+      "handle": "leomakesgames",
+      "role": "Solo developer",
+      "bio": "Roguelites, save systems, and weekly devlogs.",
+      "accent": "#ffd479",
+      "joinedAt": "2025-07-10"
+    },
+    {
+      "id": "u08",
+      "displayName": "Ada Nowak",
+      "handle": "ada_systems",
+      "role": "Engine programmer",
+      "bio": "Physics steps, ECS layouts, and profiling.",
+      "accent": "#7dd3fc",
+      "joinedAt": "2025-08-11"
+    },
+    {
+      "id": "u09",
+      "displayName": "Milo Grant",
+      "handle": "milo_audio",
+      "role": "Composer & sound designer",
+      "bio": "Synth scores for exploration games.",
+      "accent": "#f0abfc",
+      "joinedAt": "2025-09-12"
+    },
+    {
+      "id": "u10",
+      "displayName": "Petra Lind",
+      "handle": "petra_playtests",
+      "role": "UX researcher",
+      "bio": "Playtest facilitation and telemetry ethics.",
+      "accent": "#a7f3d0",
+      "joinedAt": "2025-01-10"
+    }
+  ],
+  "threads": [
+    {
+      "id": "t01",
+      "boardId": "showcase",
+      "authorId": "u01",
+      "title": "Starfall Orchard — our cozy tactics demo is live",
+      "body": "After fourteen months of weekend builds, the first public demo of Starfall Orchard is playable in the browser. You plant comet seeds by day and defend the orchard from frost sprites at night. Feedback on the tutorial pacing is especially welcome.",
+      "tags": [
+        "demo",
+        "tactics",
+        "cozy"
+      ],
+      "createdAt": "2026-12-02T09:15:00Z",
+      "views": 1840,
+      "hidden": false,
+      "kind": "showcase",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "orbit",
+        "palette": [
+          "#ffb454",
+          "#5eead4"
+        ],
+        "seed": 3
+      }
+    },
+    {
+      "id": "t02",
+      "boardId": "showcase",
+      "authorId": "u06",
+      "title": "Clockwork Tide: hand-painted harbour, now with tides that matter",
+      "body": "Clockwork Tide is a harbour-management puzzle where the tide table is the level timer. This build adds spring tides that flood the lower docks and reroute your ferries.",
+      "tags": [
+        "puzzle",
+        "art",
+        "build"
+      ],
+      "createdAt": "2026-12-03T10:15:00Z",
+      "views": 1325,
+      "hidden": false,
+      "kind": "showcase",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "wave",
+        "palette": [
+          "#5eead4",
+          "#9fd0ff"
+        ],
+        "seed": 10
+      }
+    },
+    {
+      "id": "t03",
+      "boardId": "showcase",
+      "authorId": "u07",
+      "title": "Neon Burrow — 10-minute roguelite runs, zero menus",
+      "body": "Neon Burrow drops you straight into a procedurally dug warren. No menus, no loadout screen: dig, fight, surface. Runs target ten minutes so playtesters can finish on a coffee break.",
+      "tags": [
+        "roguelite",
+        "procedural"
+      ],
+      "createdAt": "2026-12-04T11:15:00Z",
+      "views": 987,
+      "hidden": false,
+      "kind": "showcase",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "blocks",
+        "palette": [
+          "#c4b5fd",
+          "#ffb454"
+        ],
+        "seed": 17
+      }
+    },
+    {
+      "id": "t04",
+      "boardId": "showcase",
+      "authorId": "u04",
+      "title": "Paper Planets: fold a world, then walk on the creases",
+      "body": "Paper Planets is a tiny exploration game where folding the map changes gravity. This showcase build has three foldable biomes and a photo mode.",
+      "tags": [
+        "exploration",
+        "prototype"
+      ],
+      "createdAt": "2026-12-05T12:15:00Z",
+      "views": 764,
+      "hidden": false,
+      "kind": "showcase",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "peaks",
+        "palette": [
+          "#ffa08f",
+          "#ffd479"
+        ],
+        "seed": 24
+      }
+    },
+    {
+      "id": "t05",
+      "boardId": "showcase",
+      "authorId": "u09",
+      "title": "I scored a boss fight with a detuned music box",
+      "body": "Sharing the adaptive score for our lighthouse boss: a music box melody that detunes as the lamp health drops, then resolves when you relight it. Stems and implementation notes inside.",
+      "tags": [
+        "audio",
+        "adaptive-music"
+      ],
+      "createdAt": "2026-12-06T13:15:00Z",
+      "views": 642,
+      "hidden": false,
+      "kind": "showcase",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "rings",
+        "palette": [
+          "#f0abfc",
+          "#9fd0ff"
+        ],
+        "seed": 31
+      }
+    },
+    {
+      "id": "t06",
+      "boardId": "showcase",
+      "authorId": "u10",
+      "title": "Playtest results: 42 players, one confusing door",
+      "body": "We ran 42 moderated sessions on our demo. Everyone finished, but 31 players walked past the same door. Here is the heatmap, the fix, and what we changed in the lighting pass.",
+      "tags": [
+        "playtest",
+        "ux",
+        "data"
+      ],
+      "createdAt": "2026-12-07T14:15:00Z",
+      "views": 1108,
+      "hidden": false,
+      "kind": "showcase",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "grid",
+        "palette": [
+          "#8fe3ae",
+          "#ffb454"
+        ],
+        "seed": 38
+      }
+    },
+    {
+      "id": "t07",
+      "boardId": "devlog",
+      "authorId": "u01",
+      "title": "Starfall Orchard devlog — v0.9.0 beta: frost season",
+      "body": "Beta milestone reached: frost season events, grafting, and the first full year cycle. Progress notes and the road to 1.0 inside.",
+      "tags": [
+        "devlog",
+        "beta"
+      ],
+      "createdAt": "2026-12-08T15:15:00Z",
+      "views": 905,
+      "hidden": false,
+      "kind": "devlog",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "orbit",
+        "palette": [
+          "#ffb454",
+          "#ffa08f"
+        ],
+        "seed": 45
+      }
+    },
+    {
+      "id": "t08",
+      "boardId": "devlog",
+      "authorId": "u06",
+      "title": "Clockwork Tide devlog — v0.6.2 alpha: ferry pathing",
+      "body": "Alpha update: ferries now re-path around flooded docks instead of queueing. Includes the before/after graphs that convinced us to rewrite the router.",
+      "tags": [
+        "devlog",
+        "alpha"
+      ],
+      "createdAt": "2026-12-09T16:15:00Z",
+      "views": 731,
+      "hidden": false,
+      "kind": "devlog",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "wave",
+        "palette": [
+          "#5eead4",
+          "#c4b5fd"
+        ],
+        "seed": 52
+      }
+    },
+    {
+      "id": "t09",
+      "boardId": "devlog",
+      "authorId": "u07",
+      "title": "Neon Burrow devlog — v0.4.0 prototype: digging feel",
+      "body": "Prototype milestone: we rebuilt digging around a 90ms anticipation squash. Frame-by-frame breakdown and the numbers we tuned.",
+      "tags": [
+        "devlog",
+        "prototype"
+      ],
+      "createdAt": "2026-12-10T09:15:00Z",
+      "views": 588,
+      "hidden": false,
+      "kind": "devlog",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "blocks",
+        "palette": [
+          "#c4b5fd",
+          "#5eead4"
+        ],
+        "seed": 59
+      }
+    },
+    {
+      "id": "t10",
+      "boardId": "devlog",
+      "authorId": "u04",
+      "title": "Paper Planets devlog — v0.7.1 alpha: crease physics",
+      "body": "Alpha notes: creases now carry momentum, so a folded slope can launch you. Includes the stability fixes that stopped the world unfolding itself.",
+      "tags": [
+        "devlog",
+        "alpha"
+      ],
+      "createdAt": "2026-12-11T10:15:00Z",
+      "views": 503,
+      "hidden": false,
+      "kind": "devlog",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "peaks",
+        "palette": [
+          "#ffd479",
+          "#ffa08f"
+        ],
+        "seed": 66
+      }
+    },
+    {
+      "id": "t11",
+      "boardId": "devlog",
+      "authorId": "u02",
+      "title": "Lighthouse Keeper devlog — v0.5.0 alpha: storm levels",
+      "body": "Alpha milestone: storm levels with wind gusts that push your jumps. Coyote time, input buffering, and the tuning spreadsheet are all in the post.",
+      "tags": [
+        "devlog",
+        "platformer"
+      ],
+      "createdAt": "2026-12-12T11:15:00Z",
+      "views": 822,
+      "hidden": false,
+      "kind": "devlog",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "rings",
+        "palette": [
+          "#9fd0ff",
+          "#ffb454"
+        ],
+        "seed": 73
+      }
+    },
+    {
+      "id": "t12",
+      "boardId": "devlog",
+      "authorId": "u05",
+      "title": "Samloops devlog — v1.0.0 release: adaptive audio toolkit",
+      "body": "Release day: our adaptive audio toolkit is out, with stem crossfades, beat-synced stingers, and a tiny mixer that runs anywhere. Thank you to everyone who tested the beta.",
+      "tags": [
+        "devlog",
+        "release",
+        "audio"
+      ],
+      "createdAt": "2026-12-13T12:15:00Z",
+      "views": 1260,
+      "hidden": false,
+      "kind": "devlog",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": {
+        "motif": "grid",
+        "palette": [
+          "#8fe3ae",
+          "#9fd0ff"
+        ],
+        "seed": 80
+      }
+    },
+    {
+      "id": "t13",
+      "boardId": "qa",
+      "authorId": "u02",
+      "title": "Why does my coyote-time jump fire twice after landing?",
+      "body": "My platformer buffers jump input for 120ms and grants 100ms of coyote time. After a buffered jump lands, the character sometimes jumps again immediately with no new input. What state am I failing to clear?",
+      "tags": [
+        "platformer",
+        "input",
+        "physics"
+      ],
+      "createdAt": "2026-12-14T13:15:00Z",
+      "views": 1430,
+      "hidden": false,
+      "kind": "question",
+      "acceptedReplyId": "r037",
+      "pollId": null,
+      "cover": null
+    },
+    {
+      "id": "t14",
+      "boardId": "qa",
+      "authorId": "u04",
+      "title": "Tilemap collision: corners snag at exactly one tile per second",
+      "body": "A character sliding along a tile wall snags on interior corners, but only at one specific speed. AABB vs tile grid, swept movement. What am I missing?",
+      "tags": [
+        "collision",
+        "tilemap"
+      ],
+      "createdAt": "2026-12-15T14:15:00Z",
+      "views": 980,
+      "hidden": false,
+      "kind": "question",
+      "acceptedReplyId": "r040",
+      "pollId": null,
+      "cover": null
+    },
+    {
+      "id": "t15",
+      "boardId": "qa",
+      "authorId": "u07",
+      "title": "Save file corrupts when the game closes during autosave",
+      "body": "Autosave writes JSON directly over the save file. If the player closes mid-write, the file is truncated and the run is lost. What is the robust pattern for a solo dev?",
+      "tags": [
+        "save-system",
+        "files"
+      ],
+      "createdAt": "2026-12-16T15:15:00Z",
+      "views": 870,
+      "hidden": false,
+      "kind": "question",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": null
+    },
+    {
+      "id": "t16",
+      "boardId": "qa",
+      "authorId": "u09",
+      "title": "Web audio latency spikes when many short sounds overlap",
+      "body": "Triggering thirty short synth notes at once causes crackle and latency spikes in the browser build. Voices are pooled. Where is the bottleneck likely to be?",
+      "tags": [
+        "audio",
+        "web",
+        "performance"
+      ],
+      "createdAt": "2026-12-17T16:15:00Z",
+      "views": 760,
+      "hidden": false,
+      "kind": "question",
+      "acceptedReplyId": "r046",
+      "pollId": null,
+      "cover": null
+    },
+    {
+      "id": "t17",
+      "boardId": "qa",
+      "authorId": "u06",
+      "title": "Gradient banding in my sky shader on dark monitors",
+      "body": "My dusk sky gradient bands badly on dark monitors despite 8-bit output. Ordered dithering helped a little. What else should I try?",
+      "tags": [
+        "shaders",
+        "art"
+      ],
+      "createdAt": "2026-12-18T09:15:00Z",
+      "views": 690,
+      "hidden": false,
+      "kind": "question",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": null
+    },
+    {
+      "id": "t18",
+      "boardId": "qa",
+      "authorId": "u10",
+      "title": "How do you ask for telemetry consent without scaring players?",
+      "body": "We want anonymous level-completion telemetry to find difficulty spikes. How do other indie teams phrase the consent prompt so players understand and trust it?",
+      "tags": [
+        "telemetry",
+        "ux",
+        "ethics"
+      ],
+      "createdAt": "2026-12-19T10:15:00Z",
+      "views": 540,
+      "hidden": false,
+      "kind": "question",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": null
+    },
+    {
+      "id": "t19",
+      "boardId": "qa",
+      "authorId": "u03",
+      "title": "A* pathfinding over a destructible grid — replan budget?",
+      "body": "Enemies pathfind on a grid the player can dig through. Full replans for 40 enemies spike the frame. How do you budget replanning when the grid changes constantly?",
+      "tags": [
+        "pathfinding",
+        "ai",
+        "performance"
+      ],
+      "createdAt": "2026-12-20T11:15:00Z",
+      "views": 1120,
+      "hidden": false,
+      "kind": "question",
+      "acceptedReplyId": "r052",
+      "pollId": null,
+      "cover": null
+    },
+    {
+      "id": "t20",
+      "boardId": "team",
+      "authorId": "u01",
+      "title": "Community jam theme vote: pick our spring jam theme",
+      "body": "Our spring community jam runs for one weekend. Vote for the theme you would most like to build around; the winning theme is announced Friday. You can change your vote until the poll closes.",
+      "tags": [
+        "jam",
+        "poll"
+      ],
+      "createdAt": "2026-12-21T12:15:00Z",
+      "views": 1540,
+      "hidden": false,
+      "kind": "team",
+      "acceptedReplyId": null,
+      "pollId": "p1",
+      "cover": null
+    },
+    {
+      "id": "t21",
+      "boardId": "team",
+      "authorId": "u10",
+      "title": "Playtest swap: which session length works for you?",
+      "body": "Organising a playtest swap ring: you test my build, I test yours. Vote for the session length you can honestly commit to each week.",
+      "tags": [
+        "playtest",
+        "poll",
+        "recruiting"
+      ],
+      "createdAt": "2026-12-22T13:15:00Z",
+      "views": 890,
+      "hidden": false,
+      "kind": "team",
+      "acceptedReplyId": null,
+      "pollId": "p2",
+      "cover": null
+    },
+    {
+      "id": "t22",
+      "boardId": "team",
+      "authorId": "u05",
+      "title": "Toolkit roadmap vote: what should we build next?",
+      "body": "The adaptive audio toolkit roadmap is open. Vote for the next feature; the top pick ships in the next minor release. Changing your vote is fine until Friday.",
+      "tags": [
+        "roadmap",
+        "poll",
+        "audio"
+      ],
+      "createdAt": "2026-12-23T14:15:00Z",
+      "views": 1030,
+      "hidden": false,
+      "kind": "team",
+      "acceptedReplyId": null,
+      "pollId": "p3",
+      "cover": null
+    },
+    {
+      "id": "t23",
+      "boardId": "team",
+      "authorId": "u04",
+      "title": "Looking for a pixel artist for a two-month tactics prototype",
+      "body": "Small team, revenue share plus a modest stipend, remote and async-friendly. Portfolio of readable unit sprites matters more than volume. Details and current build inside.",
+      "tags": [
+        "recruiting",
+        "art"
+      ],
+      "createdAt": "2026-12-24T15:15:00Z",
+      "views": 720,
+      "hidden": false,
+      "kind": "team",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": null
+    },
+    {
+      "id": "t24",
+      "boardId": "team",
+      "authorId": "u08",
+      "title": "Engine study group: fixed timestep deep-dive, Thursdays",
+      "body": "Starting a weekly study group on fixed timesteps, interpolation, and deterministic simulation. Bring a bug you have actually hit; we debug live.",
+      "tags": [
+        "study-group",
+        "engine"
+      ],
+      "createdAt": "2026-12-25T16:15:00Z",
+      "views": 660,
+      "hidden": false,
+      "kind": "team",
+      "acceptedReplyId": null,
+      "pollId": null,
+      "cover": null
+    }
+  ],
+  "replies": [
+    {
+      "id": "r001",
+      "threadId": "t01",
+      "authorId": "u06",
+      "body": "The night palette reads beautifully — frost sprites pop without a UI outline.",
+      "createdAt": "2026-12-02T11:40:00Z",
+      "likes": 21,
+      "hidden": false
+    },
+    {
+      "id": "r002",
+      "threadId": "t01",
+      "authorId": "u10",
+      "body": "Tutorial took me six minutes; the grafting step needs one earlier hint.",
+      "createdAt": "2026-12-02T13:40:00Z",
+      "likes": 14,
+      "hidden": false
+    },
+    {
+      "id": "r003",
+      "threadId": "t01",
+      "authorId": "u07",
+      "body": "Planted a full row of comet pears and the combo text felt great.",
+      "createdAt": "2026-12-02T15:40:00Z",
+      "likes": 9,
+      "hidden": false
+    },
+    {
+      "id": "r004",
+      "threadId": "t02",
+      "authorId": "u01",
+      "body": "Spring tide flooding the market square is a lovely pressure spike.",
+      "createdAt": "2026-12-03T11:40:00Z",
+      "likes": 17,
+      "hidden": false
+    },
+    {
+      "id": "r005",
+      "threadId": "t02",
+      "authorId": "u04",
+      "body": "Would love a debug view of the tide graph while placing docks.",
+      "createdAt": "2026-12-03T13:40:00Z",
+      "likes": 8,
+      "hidden": false
+    },
+    {
+      "id": "r006",
+      "threadId": "t02",
+      "authorId": "u09",
+      "body": "The harbour bells detuning as water rises is a great audio cue.",
+      "createdAt": "2026-12-03T15:40:00Z",
+      "likes": 12,
+      "hidden": false
+    },
+    {
+      "id": "r007",
+      "threadId": "t03",
+      "authorId": "u03",
+      "body": "Zero-menu start is brave and it works. Death recap could show depth.",
+      "createdAt": "2026-12-04T11:40:00Z",
+      "likes": 11,
+      "hidden": false
+    },
+    {
+      "id": "r008",
+      "threadId": "t03",
+      "authorId": "u02",
+      "body": "Digging feels chunky in the best way. Wall-slide when?",
+      "createdAt": "2026-12-04T13:40:00Z",
+      "likes": 7,
+      "hidden": false
+    },
+    {
+      "id": "r009",
+      "threadId": "t03",
+      "authorId": "u08",
+      "body": "Seed sharing on the recap screen would help bug reports a lot.",
+      "createdAt": "2026-12-04T15:40:00Z",
+      "likes": 10,
+      "hidden": false
+    },
+    {
+      "id": "r010",
+      "threadId": "t04",
+      "authorId": "u06",
+      "body": "Crease shadows selling the fold is such a smart cheap trick.",
+      "createdAt": "2026-12-05T11:40:00Z",
+      "likes": 13,
+      "hidden": false
+    },
+    {
+      "id": "r011",
+      "threadId": "t04",
+      "authorId": "u10",
+      "body": "Photo mode hid the HUD perfectly. Sharing works well.",
+      "createdAt": "2026-12-05T13:40:00Z",
+      "likes": 6,
+      "hidden": false
+    },
+    {
+      "id": "r012",
+      "threadId": "t04",
+      "authorId": "u05",
+      "body": "Paper rustle layered with wind chimes — instant calm.",
+      "createdAt": "2026-12-05T15:40:00Z",
+      "likes": 8,
+      "hidden": false
+    },
+    {
+      "id": "r013",
+      "threadId": "t05",
+      "authorId": "u05",
+      "body": "Crossfading detune by lamp health instead of phase is elegant.",
+      "createdAt": "2026-12-06T11:40:00Z",
+      "likes": 15,
+      "hidden": false
+    },
+    {
+      "id": "r014",
+      "threadId": "t05",
+      "authorId": "u02",
+      "body": "That final resolved chord after relighting gave me chills.",
+      "createdAt": "2026-12-06T13:40:00Z",
+      "likes": 9,
+      "hidden": false
+    },
+    {
+      "id": "r015",
+      "threadId": "t05",
+      "authorId": "u01",
+      "body": "Please write up the stem budget — mobile devs will thank you.",
+      "createdAt": "2026-12-06T15:40:00Z",
+      "likes": 7,
+      "hidden": false
+    },
+    {
+      "id": "r016",
+      "threadId": "t06",
+      "authorId": "u01",
+      "body": "Classic. The door was darker than every fake door around it.",
+      "createdAt": "2026-12-07T11:40:00Z",
+      "likes": 18,
+      "hidden": false
+    },
+    {
+      "id": "r017",
+      "threadId": "t06",
+      "authorId": "u04",
+      "body": "Heatmap overlay on the level screenshot makes this instantly clear.",
+      "createdAt": "2026-12-07T13:40:00Z",
+      "likes": 12,
+      "hidden": false
+    },
+    {
+      "id": "r018",
+      "threadId": "t06",
+      "authorId": "u07",
+      "body": "We had the same issue; a floor inlay solved it overnight.",
+      "createdAt": "2026-12-07T15:40:00Z",
+      "likes": 6,
+      "hidden": false
+    },
+    {
+      "id": "r019",
+      "threadId": "t07",
+      "authorId": "u06",
+      "body": "Frost creeping over the orchard tiles is gorgeous.",
+      "createdAt": "2026-12-08T11:40:00Z",
+      "likes": 10,
+      "hidden": false
+    },
+    {
+      "id": "r020",
+      "threadId": "t07",
+      "authorId": "u10",
+      "body": "Year cycle pacing feels right at roughly 40 minutes.",
+      "createdAt": "2026-12-08T13:40:00Z",
+      "likes": 8,
+      "hidden": false
+    },
+    {
+      "id": "r021",
+      "threadId": "t07",
+      "authorId": "u03",
+      "body": "Any chance of a fast-forward for repeat playtesters?",
+      "createdAt": "2026-12-08T15:40:00Z",
+      "likes": 5,
+      "hidden": false
+    },
+    {
+      "id": "r022",
+      "threadId": "t08",
+      "authorId": "u08",
+      "body": "Re-pathing on tide change instead of per-frame is the right call.",
+      "createdAt": "2026-12-09T11:40:00Z",
+      "likes": 9,
+      "hidden": false
+    },
+    {
+      "id": "r023",
+      "threadId": "t08",
+      "authorId": "u04",
+      "body": "Graphs made the win obvious. Stealing this format.",
+      "createdAt": "2026-12-09T13:40:00Z",
+      "likes": 7,
+      "hidden": false
+    },
+    {
+      "id": "r024",
+      "threadId": "t08",
+      "authorId": "u01",
+      "body": "Harbour feels alive now that ferries improvise.",
+      "createdAt": "2026-12-09T15:40:00Z",
+      "likes": 6,
+      "hidden": false
+    },
+    {
+      "id": "r025",
+      "threadId": "t09",
+      "authorId": "u02",
+      "body": "90ms squash is exactly the chunkiness I felt in the demo.",
+      "createdAt": "2026-12-10T11:40:00Z",
+      "likes": 8,
+      "hidden": false
+    },
+    {
+      "id": "r026",
+      "threadId": "t09",
+      "authorId": "u08",
+      "body": "Publishing your tuning table is generous and useful.",
+      "createdAt": "2026-12-10T13:40:00Z",
+      "likes": 11,
+      "hidden": false
+    },
+    {
+      "id": "r027",
+      "threadId": "t09",
+      "authorId": "u09",
+      "body": "Dig sounds pitched by depth would sell it further.",
+      "createdAt": "2026-12-10T15:40:00Z",
+      "likes": 4,
+      "hidden": false
+    },
+    {
+      "id": "r028",
+      "threadId": "t10",
+      "authorId": "u03",
+      "body": "Momentum through folds opens speedrun routes already.",
+      "createdAt": "2026-12-11T11:40:00Z",
+      "likes": 9,
+      "hidden": false
+    },
+    {
+      "id": "r029",
+      "threadId": "t10",
+      "authorId": "u06",
+      "body": "World unfolding itself is a bug I would frame on a wall.",
+      "createdAt": "2026-12-11T13:40:00Z",
+      "likes": 13,
+      "hidden": false
+    },
+    {
+      "id": "r030",
+      "threadId": "t10",
+      "authorId": "u10",
+      "body": "New players understood crease launches without a tutorial.",
+      "createdAt": "2026-12-11T15:40:00Z",
+      "likes": 7,
+      "hidden": false
+    },
+    {
+      "id": "r031",
+      "threadId": "t11",
+      "authorId": "u08",
+      "body": "Wind gust telegraphing with lamp flicker is readable and fair.",
+      "createdAt": "2026-12-12T11:40:00Z",
+      "likes": 10,
+      "hidden": false
+    },
+    {
+      "id": "r032",
+      "threadId": "t11",
+      "authorId": "u05",
+      "body": "Gust audio swell before the push is doing heavy lifting.",
+      "createdAt": "2026-12-12T13:40:00Z",
+      "likes": 8,
+      "hidden": false
+    },
+    {
+      "id": "r033",
+      "threadId": "t11",
+      "authorId": "u01",
+      "body": "Storm palette still keeps the keeper silhouette clear.",
+      "createdAt": "2026-12-12T15:40:00Z",
+      "likes": 9,
+      "hidden": false
+    },
+    {
+      "id": "r034",
+      "threadId": "t12",
+      "authorId": "u09",
+      "body": "Beat-synced stingers alone are worth it. Congrats on 1.0!",
+      "createdAt": "2026-12-13T11:40:00Z",
+      "likes": 16,
+      "hidden": false
+    },
+    {
+      "id": "r035",
+      "threadId": "t12",
+      "authorId": "u01",
+      "body": "From prototype thread to release — lovely arc.",
+      "createdAt": "2026-12-13T13:40:00Z",
+      "likes": 12,
+      "hidden": false
+    },
+    {
+      "id": "r036",
+      "threadId": "t12",
+      "authorId": "u07",
+      "body": "Integrated it in an evening; docs are excellent.",
+      "createdAt": "2026-12-13T15:40:00Z",
+      "likes": 10,
+      "hidden": false
+    },
+    {
+      "id": "r037",
+      "threadId": "t13",
+      "authorId": "u08",
+      "body": "You are clearing the buffer on jump execution but not the coyote timer. On landing, the still-live coyote window plus the unconsumed buffered press satisfies the jump condition a second time. Consume both the buffered press and the coyote window in the same transition that starts the jump, and only re-arm coyote time when grounded state is entered from a fall.",
+      "createdAt": "2026-12-14T11:40:00Z",
+      "likes": 34,
+      "hidden": false
+    },
+    {
+      "id": "r038",
+      "threadId": "t13",
+      "authorId": "u03",
+      "body": "Check whether your grounded flag flickers for one physics step on slopes — that can re-trigger a buffered jump too.",
+      "createdAt": "2026-12-14T13:40:00Z",
+      "likes": 15,
+      "hidden": false
+    },
+    {
+      "id": "r039",
+      "threadId": "t13",
+      "authorId": "u05",
+      "body": "I hit this when jump was polled in both update and fixed update. Poll once, store the timestamp.",
+      "createdAt": "2026-12-14T15:40:00Z",
+      "likes": 11,
+      "hidden": false
+    },
+    {
+      "id": "r040",
+      "threadId": "t14",
+      "authorId": "u01",
+      "body": "Merge collinear tile edges into single segments before sweeping. Interior corners between two wall tiles are not real geometry, and at certain speeds your sweep resolves against the phantom corner. Segment merging removes the snag at every speed, not just the one you tuned for.",
+      "createdAt": "2026-12-15T11:40:00Z",
+      "likes": 27,
+      "hidden": false
+    },
+    {
+      "id": "r041",
+      "threadId": "t14",
+      "authorId": "u08",
+      "body": "Epsilon shrink on the AABB helps but hides the real issue.",
+      "createdAt": "2026-12-15T13:40:00Z",
+      "likes": 9,
+      "hidden": false
+    },
+    {
+      "id": "r042",
+      "threadId": "t14",
+      "authorId": "u03",
+      "body": "Log which tile face wins the resolution; the pattern will jump out.",
+      "createdAt": "2026-12-15T15:40:00Z",
+      "likes": 6,
+      "hidden": false
+    },
+    {
+      "id": "r043",
+      "threadId": "t15",
+      "authorId": "u04",
+      "body": "Write to a temp file in the same directory, fsync, then rename over the save. Rename is atomic on the same filesystem, so readers see either the old save or the new one, never a torn file. Keep one rotating backup for extra safety.",
+      "createdAt": "2026-12-16T11:40:00Z",
+      "likes": 22,
+      "hidden": false
+    },
+    {
+      "id": "r044",
+      "threadId": "t15",
+      "authorId": "u08",
+      "body": "Add a checksum field so you can detect corruption and fall back.",
+      "createdAt": "2026-12-16T13:40:00Z",
+      "likes": 13,
+      "hidden": false
+    },
+    {
+      "id": "r045",
+      "threadId": "t15",
+      "authorId": "u10",
+      "body": "Also tell the player when a backup was restored; silent recovery confuses people.",
+      "createdAt": "2026-12-16T15:40:00Z",
+      "likes": 8,
+      "hidden": false
+    },
+    {
+      "id": "r046",
+      "threadId": "t16",
+      "authorId": "u05",
+      "body": "You are probably creating a gain node per note and never disconnecting finished ones, so the graph grows all session. Pool the whole voice chain — source, gain, filter — and disconnect or reuse on ended. Also cap simultaneous voices by priority; thirty identical ticks do not need thirty nodes.",
+      "createdAt": "2026-12-17T11:40:00Z",
+      "likes": 19,
+      "hidden": false
+    },
+    {
+      "id": "r047",
+      "threadId": "t16",
+      "authorId": "u03",
+      "body": "Profile the audio thread separately; main-thread GC can masquerade as audio latency.",
+      "createdAt": "2026-12-17T13:40:00Z",
+      "likes": 10,
+      "hidden": false
+    },
+    {
+      "id": "r048",
+      "threadId": "t16",
+      "authorId": "u06",
+      "body": "A master compressor will hide some crackle but fix the graph first.",
+      "createdAt": "2026-12-17T15:40:00Z",
+      "likes": 7,
+      "hidden": false
+    },
+    {
+      "id": "r049",
+      "threadId": "t17",
+      "authorId": "u01",
+      "body": "Add blue-noise dithering in the fragment shader scaled by the gradient slope, and do the gradient in linear space before converting to sRGB. Most banding I see is gamma-space interpolation making the dark steps huge.",
+      "createdAt": "2026-12-18T11:40:00Z",
+      "likes": 16,
+      "hidden": false
+    },
+    {
+      "id": "r050",
+      "threadId": "t17",
+      "authorId": "u08",
+      "body": "Check your render target format; an 8-bit intermediate undoes everything downstream.",
+      "createdAt": "2026-12-18T13:40:00Z",
+      "likes": 12,
+      "hidden": false
+    },
+    {
+      "id": "r051",
+      "threadId": "t17",
+      "authorId": "u04",
+      "body": "A subtle noise texture overlay is the cheap classic for a reason.",
+      "createdAt": "2026-12-18T15:40:00Z",
+      "likes": 5,
+      "hidden": false
+    },
+    {
+      "id": "r052",
+      "threadId": "t19",
+      "authorId": "u08",
+      "body": "Replan on a budget: queue enemies by distance to the player and spend at most 2ms per frame, letting distant enemies follow stale paths. Invalidate only paths crossing changed cells, and share one flow field for enemies with the same target. Forty agents rarely need forty searches.",
+      "createdAt": "2026-12-20T11:40:00Z",
+      "likes": 29,
+      "hidden": false
+    },
+    {
+      "id": "r053",
+      "threadId": "t19",
+      "authorId": "u01",
+      "body": "Flow fields changed our tactics game completely; worth the rewrite.",
+      "createdAt": "2026-12-20T13:40:00Z",
+      "likes": 14,
+      "hidden": false
+    },
+    {
+      "id": "r054",
+      "threadId": "t19",
+      "authorId": "u07",
+      "body": "Stale paths look like personality. Enemies hesitating reads as AI.",
+      "createdAt": "2026-12-20T15:40:00Z",
+      "likes": 9,
+      "hidden": false
+    },
+    {
+      "id": "r055",
+      "threadId": "t19",
+      "authorId": "u04",
+      "body": "Cache region connectivity so digging a wall only invalidates one region.",
+      "createdAt": "2026-12-20T17:40:00Z",
+      "likes": 11,
+      "hidden": false
+    },
+    {
+      "id": "r056",
+      "threadId": "t19",
+      "authorId": "u02",
+      "body": "Time-slicing by distance is what our storm enemies use too.",
+      "createdAt": "2026-12-20T19:40:00Z",
+      "likes": 6,
+      "hidden": false
+    },
+    {
+      "id": "r057",
+      "threadId": "t19",
+      "authorId": "u10",
+      "body": "Players never noticed replans under about 300ms in our tests.",
+      "createdAt": "2026-12-20T21:40:00Z",
+      "likes": 8,
+      "hidden": false
+    },
+    {
+      "id": "r058",
+      "threadId": "t20",
+      "authorId": "u02",
+      "body": "Tide-locked harbours, obviously. No bias from recent threads.",
+      "createdAt": "2026-12-21T11:40:00Z",
+      "likes": 12,
+      "hidden": false
+    },
+    {
+      "id": "r059",
+      "threadId": "t20",
+      "authorId": "u06",
+      "body": "A garden that fights back has so much art potential.",
+      "createdAt": "2026-12-21T13:40:00Z",
+      "likes": 10,
+      "hidden": false
+    },
+    {
+      "id": "r060",
+      "threadId": "t20",
+      "authorId": "u09",
+      "body": "Whatever wins, I am offering a free jam soundtrack pack.",
+      "createdAt": "2026-12-21T15:40:00Z",
+      "likes": 15,
+      "hidden": false
+    },
+    {
+      "id": "r061",
+      "threadId": "t21",
+      "authorId": "u07",
+      "body": "Thirty minutes is my honest ceiling on weekdays.",
+      "createdAt": "2026-12-22T11:40:00Z",
+      "likes": 8,
+      "hidden": false
+    },
+    {
+      "id": "r062",
+      "threadId": "t21",
+      "authorId": "u04",
+      "body": "Shorter sessions, more often, beats one long monthly slog.",
+      "createdAt": "2026-12-22T13:40:00Z",
+      "likes": 9,
+      "hidden": false
+    },
+    {
+      "id": "r063",
+      "threadId": "t21",
+      "authorId": "u01",
+      "body": "I will host the swap calendar once the poll settles.",
+      "createdAt": "2026-12-22T15:40:00Z",
+      "likes": 11,
+      "hidden": false
+    },
+    {
+      "id": "r064",
+      "threadId": "t22",
+      "authorId": "u09",
+      "body": "Beat-synced stingers changed my boss fight. More of that.",
+      "createdAt": "2026-12-23T11:40:00Z",
+      "likes": 13,
+      "hidden": false
+    },
+    {
+      "id": "r065",
+      "threadId": "t22",
+      "authorId": "u03",
+      "body": "A visual stem mixer would lower the barrier a lot.",
+      "createdAt": "2026-12-23T13:40:00Z",
+      "likes": 10,
+      "hidden": false
+    },
+    {
+      "id": "r066",
+      "threadId": "t22",
+      "authorId": "u08",
+      "body": "Deterministic playback for replays, please and thank you.",
+      "createdAt": "2026-12-23T15:40:00Z",
+      "likes": 12,
+      "hidden": false
+    },
+    {
+      "id": "r067",
+      "threadId": "t23",
+      "authorId": "u06",
+      "body": "Readable silhouettes at 32px is my whole thing — sending a portfolio.",
+      "createdAt": "2026-12-24T11:40:00Z",
+      "likes": 9,
+      "hidden": false
+    },
+    {
+      "id": "r068",
+      "threadId": "t23",
+      "authorId": "u01",
+      "body": "Endorsing this team; their devlogs are models of clarity.",
+      "createdAt": "2026-12-24T13:40:00Z",
+      "likes": 14,
+      "hidden": false
+    },
+    {
+      "id": "r069",
+      "threadId": "t23",
+      "authorId": "u10",
+      "body": "Happy to playtest the prototype once art lands.",
+      "createdAt": "2026-12-24T15:40:00Z",
+      "likes": 5,
+      "hidden": false
+    },
+    {
+      "id": "r070",
+      "threadId": "t24",
+      "authorId": "u03",
+      "body": "Bringing my double-jump bug as tribute.",
+      "createdAt": "2026-12-25T11:40:00Z",
+      "likes": 10,
+      "hidden": false
+    },
+    {
+      "id": "r071",
+      "threadId": "t24",
+      "authorId": "u02",
+      "body": "That bug might be mine, actually. See you Thursday.",
+      "createdAt": "2026-12-25T13:40:00Z",
+      "likes": 12,
+      "hidden": false
+    },
+    {
+      "id": "r072",
+      "threadId": "t24",
+      "authorId": "u07",
+      "body": "Deterministic saves would fix half my support mail.",
+      "createdAt": "2026-12-25T15:40:00Z",
+      "likes": 7,
+      "hidden": false
+    }
+  ],
+  "polls": [
+    {
+      "id": "p1",
+      "threadId": "t20",
+      "question": "Spring jam theme?",
+      "closesAt": "2027-01-09T18:00:00Z",
+      "options": [
+        {
+          "id": "p1a",
+          "label": "Tide-locked harbours"
+        },
+        {
+          "id": "p1b",
+          "label": "A garden that fights back"
+        },
+        {
+          "id": "p1c",
+          "label": "One-button boss rush"
+        },
+        {
+          "id": "p1d",
+          "label": "Maps that fold"
+        }
+      ],
+      "ballots": {
+        "u01": "p1b",
+        "u02": "p1a",
+        "u03": "p1a",
+        "u04": "p1d",
+        "u05": "p1c",
+        "u06": "p1a",
+        "u07": "p1b",
+        "u08": "p1a",
+        "u09": "p1b"
+      }
+    },
+    {
+      "id": "p2",
+      "threadId": "t21",
+      "question": "Weekly playtest session length?",
+      "closesAt": "2027-01-08T18:00:00Z",
+      "options": [
+        {
+          "id": "p2a",
+          "label": "15 minutes"
+        },
+        {
+          "id": "p2b",
+          "label": "30 minutes"
+        },
+        {
+          "id": "p2c",
+          "label": "60 minutes"
+        }
+      ],
+      "ballots": {
+        "u01": "p2b",
+        "u02": "p2b",
+        "u04": "p2a",
+        "u07": "p2b",
+        "u08": "p2c",
+        "u09": "p2a",
+        "u10": "p2b"
+      }
+    },
+    {
+      "id": "p3",
+      "threadId": "t22",
+      "question": "Next toolkit feature?",
+      "closesAt": "2027-01-10T18:00:00Z",
+      "options": [
+        {
+          "id": "p3a",
+          "label": "Visual stem mixer"
+        },
+        {
+          "id": "p3b",
+          "label": "Beat-synced stingers"
+        },
+        {
+          "id": "p3c",
+          "label": "Deterministic playback"
+        },
+        {
+          "id": "p3d",
+          "label": "Spatial audio zones"
+        }
+      ],
+      "ballots": {
+        "u01": "p3b",
+        "u03": "p3a",
+        "u05": "p3b",
+        "u06": "p3d",
+        "u07": "p3a",
+        "u08": "p3c",
+        "u09": "p3b",
+        "u10": "p3d"
+      }
+    }
+  ],
+  "devlogs": [
+    {
+      "id": "d01",
+      "threadId": "t09",
+      "project": "Neon Burrow",
+      "authorId": "u07",
+      "version": "0.2.0",
+      "milestone": "prototype",
+      "title": "First diggable warren",
+      "summary": "Procedural rooms connect and collapse; digging is functional but floaty.",
+      "progress": 35,
+      "date": "2026-11-06T10:00:00Z"
+    },
+    {
+      "id": "d02",
+      "threadId": "t09",
+      "project": "Neon Burrow",
+      "authorId": "u07",
+      "version": "0.4.0",
+      "milestone": "prototype",
+      "title": "Digging feel rebuild",
+      "summary": "90ms anticipation squash and depth-pitched dig sounds.",
+      "progress": 48,
+      "date": "2026-12-11T10:00:00Z"
+    },
+    {
+      "id": "d03",
+      "threadId": "t08",
+      "project": "Clockwork Tide",
+      "authorId": "u06",
+      "version": "0.5.0",
+      "milestone": "alpha",
+      "title": "Tide table prototype",
+      "summary": "Ferries follow fixed routes; spring tides flood the market.",
+      "progress": 52,
+      "date": "2026-11-18T10:00:00Z"
+    },
+    {
+      "id": "d04",
+      "threadId": "t08",
+      "project": "Clockwork Tide",
+      "authorId": "u06",
+      "version": "0.6.2",
+      "milestone": "alpha",
+      "title": "Ferry re-pathing",
+      "summary": "Ferries re-route around flooded docks on tide change.",
+      "progress": 61,
+      "date": "2026-12-10T10:00:00Z"
+    },
+    {
+      "id": "d05",
+      "threadId": "t10",
+      "project": "Paper Planets",
+      "authorId": "u04",
+      "version": "0.6.0",
+      "milestone": "alpha",
+      "title": "Foldable biomes",
+      "summary": "Three biomes fold; gravity follows the crease normal.",
+      "progress": 57,
+      "date": "2026-11-25T10:00:00Z"
+    },
+    {
+      "id": "d06",
+      "threadId": "t10",
+      "project": "Paper Planets",
+      "authorId": "u04",
+      "version": "0.7.1",
+      "milestone": "alpha",
+      "title": "Crease momentum",
+      "summary": "Folded slopes carry momentum and can launch the player.",
+      "progress": 66,
+      "date": "2026-12-12T10:00:00Z"
+    },
+    {
+      "id": "d07",
+      "threadId": "t11",
+      "project": "Lighthouse Keeper",
+      "authorId": "u02",
+      "version": "0.4.0",
+      "milestone": "alpha",
+      "title": "Input buffering pass",
+      "summary": "120ms jump buffer and 100ms coyote time tuned with playtesters.",
+      "progress": 58,
+      "date": "2026-11-29T10:00:00Z"
+    },
+    {
+      "id": "d08",
+      "threadId": "t11",
+      "project": "Lighthouse Keeper",
+      "authorId": "u02",
+      "version": "0.5.0",
+      "milestone": "alpha",
+      "title": "Storm levels",
+      "summary": "Wind gusts telegraphed by lamp flicker push jumps fairly.",
+      "progress": 70,
+      "date": "2026-12-13T10:00:00Z"
+    },
+    {
+      "id": "d09",
+      "threadId": "t07",
+      "project": "Starfall Orchard",
+      "authorId": "u01",
+      "version": "0.8.0",
+      "milestone": "beta",
+      "title": "Grafting system",
+      "summary": "Comet-seed grafting combines crop traits across seasons.",
+      "progress": 78,
+      "date": "2026-12-01T10:00:00Z"
+    },
+    {
+      "id": "d10",
+      "threadId": "t07",
+      "project": "Starfall Orchard",
+      "authorId": "u01",
+      "version": "0.9.0",
+      "milestone": "beta",
+      "title": "Frost season",
+      "summary": "First full year cycle with frost events and beta demo.",
+      "progress": 86,
+      "date": "2026-12-09T10:00:00Z"
+    },
+    {
+      "id": "d11",
+      "threadId": "t12",
+      "project": "Samloops Toolkit",
+      "authorId": "u05",
+      "version": "0.9.0",
+      "milestone": "beta",
+      "title": "Stem crossfades",
+      "summary": "Beat-aligned stem crossfades with a tiny runtime mixer.",
+      "progress": 92,
+      "date": "2026-12-03T10:00:00Z"
+    },
+    {
+      "id": "d12",
+      "threadId": "t12",
+      "project": "Samloops Toolkit",
+      "authorId": "u05",
+      "version": "1.0.0",
+      "milestone": "release",
+      "title": "Toolkit release",
+      "summary": "Public 1.0 with docs, examples, and deterministic stingers.",
+      "progress": 100,
+      "date": "2026-12-14T10:00:00Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n01",
+      "userId": "u02",
+      "actorId": "u08",
+      "type": "acceptance",
+      "threadId": "t13",
+      "message": "Ada Nowak answered your coyote-time question.",
+      "createdAt": "2026-12-15T09:20:00Z",
+      "read": false
+    },
+    {
+      "id": "n02",
+      "userId": "u02",
+      "actorId": "u05",
+      "type": "reply",
+      "threadId": "t11",
+      "message": "Sam Okafor replied to your storm-level devlog.",
+      "createdAt": "2026-12-15T11:05:00Z",
+      "read": false
+    },
+    {
+      "id": "n03",
+      "userId": "u02",
+      "actorId": "u01",
+      "type": "mention",
+      "threadId": "t24",
+      "message": "Mara Voss mentioned you in the engine study group.",
+      "createdAt": "2026-12-16T08:30:00Z",
+      "read": false
+    },
+    {
+      "id": "n04",
+      "userId": "u02",
+      "actorId": "u10",
+      "type": "reply",
+      "threadId": "t11",
+      "message": "Petra Lind replied to your storm-level devlog.",
+      "createdAt": "2026-12-14T16:45:00Z",
+      "read": true
+    },
+    {
+      "id": "n05",
+      "userId": "u04",
+      "actorId": "u01",
+      "type": "acceptance",
+      "threadId": "t14",
+      "message": "Mara Voss answered your tilemap collision question.",
+      "createdAt": "2026-12-15T10:10:00Z",
+      "read": false
+    },
+    {
+      "id": "n06",
+      "userId": "u07",
+      "actorId": "u04",
+      "type": "reply",
+      "threadId": "t15",
+      "message": "Ines Duarte replied to your save-file question.",
+      "createdAt": "2026-12-15T13:25:00Z",
+      "read": false
+    },
+    {
+      "id": "n07",
+      "userId": "u01",
+      "actorId": "u06",
+      "type": "reply",
+      "threadId": "t01",
+      "message": "Rin Takahashi replied to your Starfall Orchard showcase.",
+      "createdAt": "2026-12-15T15:00:00Z",
+      "read": false
+    },
+    {
+      "id": "n08",
+      "userId": "u06",
+      "actorId": "u08",
+      "type": "reply",
+      "threadId": "t08",
+      "message": "Ada Nowak replied to your ferry pathing devlog.",
+      "createdAt": "2026-12-16T09:15:00Z",
+      "read": true
+    }
+  ]
+}
